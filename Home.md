@@ -12,7 +12,7 @@ Paradox is based on Scythe AntiCheat and can be found [here.](https://github.com
   <img src="https://img.shields.io/github/license/Visual1mpact/Paradox_AntiCheat?style=plastic&logo=appveyor" alt="License"/>
 </div>
 
-# <img src="https://i.imgur.com/qrmiA7I.png" border="0" width="220"> Welcome
+# <img src="https://i.imgur.com/qrmiA7I.png" border="0" width="220">
 Paradox anticheat is a utility to fight against malicious hackers on Bedrock Edition. As long as gametest is enabled, it should be plug and play - but you can use it for so much more! A guide to modifying it, and customizing the modules can be found here! To see if gametest is enabled, use /function help.
 
 To become a staff member or op, run the command ```/function op``` and if you want to run it for someone else, use ```/execute {playernane} ~~~ function op```
