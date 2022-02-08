@@ -12,10 +12,15 @@ Paradox is based on Scythe AntiCheat and can be found [here.](https://github.com
   <img src="https://img.shields.io/github/license/Visual1mpact/Paradox_AntiCheat?style=plastic&logo=appveyor" alt="License"/>
 </div>
 
-# <img src="https://i.imgur.com/hPmoJ2j.png" border="0" width = 390>
-Want to disable/enable modules? The best way to do this is too navigate to your file location of your Minecraft files, usually located at: `%LocalAppData%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\minecraftWorlds`
+# <img src="https://i.imgur.com/oLD9DYy.png" border="0" width = 150>
 
+Want to modify the addon? The best way to do this is too navigate to your file location of your Minecraft files, usually located at: `%LocalAppData%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\minecraftWorlds`
 
+Once you navigate there, go into behaviour packs, and then paradox anticheat. This is where all modifications will start!
+
+# <img src="https://i.imgur.com/gDtWuZH.png" border="0" width = 200>
+
+To disable/enable modules, or change settings, navigate through `scripts/data/config.js` and open the file - you can edit the file with whatever program you want (including just notes). The top of the file is a list of all the commands that you can set to `true` or `false` depending if you want to see them in game. Below those is a list of paradox’s modules. Below is an example module:   
 
 ```js
         "antikbA": {
@@ -23,3 +28,14 @@ Want to disable/enable modules? The best way to do this is too navigate to your 
             "magnitude": -0.078
         }
 ```
+Enabled is currently set to `true`, which means it’s running in game. In some modules, there may be special settings - this one has `magnitude` definitions below:
+* `magnitude` - takes a float value, and controls the amount of motion detected as none in the velocity (antikb) module.
+* `minLength` - takes an int value, and controls how long a sting can be minimum - used for bad packets.
+* `maxlength` - takes an int value, and controls how long a sting can be maximum - used for bad packets.
+* `minNameLength` - takes an int value, and is the same as minLength, but for player names in namespoof.
+* `maxNameLength` - takes an int value, and is the same as maxLength, but for player names in namespoof.
+* `overworld` - takes a bool, and controls where the check can be run (only used for bedrock validate).
+* `nether` - takes a bool, and controls where the check can be run (only used for bedrock validate).
+* `reach` - takes an int value, and controls how far is considered illegal reach in the reach check.
+* `speed` - takes a float value, and controls how fast is considered illegal in the speed check
+* `maxStack` - takes an int, and controls what is considered a max stack check in hack clients.
