@@ -42,4 +42,19 @@ Enabled is currently set to `true`, which means it’s running in game. In some 
 
 # <img src="https://i.imgur.com/d2bN8jW.png" border="0" width=200 >
 
-To add names to the global ban list, navigate through `scripts/data/globalban.js` and open the file - you can edit the file with whatever program you want (including just notes). Add new names at the top
+To add names to the global ban list, navigate through `scripts/data/globalban.js` and open the file - you can edit the file with whatever program you want (including just notes). Add new names at the top using the same format as those below it. For reference:
+
+Before:
+```js
+export const banplayer = [
+    {name: 'DividingHare956'},
+    {name: 'Wildanimal49'},
+```
+
+After:
+```js
+export const banplayer = [
+    {name: 'DividingHare956'},
+    {name: 'YourAddedName'},
+    {name: 'Wildanimal49'},
+```
