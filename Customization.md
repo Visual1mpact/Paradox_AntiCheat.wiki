@@ -13,77 +13,13 @@ Paradox is based on Scythe AntiCheat and can be found [here.](https://github.com
 </div>
 
 # <img src="https://i.imgur.com/hPmoJ2j.png" border="0" width = 390>
-Want to disable/enable modules? (still working on this lol)
+Want to disable/enable modules? The best way to do this is too navigate to your file location of your Minecraft files, usually located: `%LocalAppData%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\minecraftWorlds`
+
+
 
 ```js
-    "modules": {
-        "badpackets2": {
-            "enabled": true,
-            "minLength": 1,
-            "maxlength": 512
-        },
-        "spammerA": {
-            "enabled": true
-        },
-        "spammerB": {
-            "enabled": true
-        },
-        "spammerC": {
-            "enabled": true
-        },
-        "spammerD": {
-            "enabled": true
-        },
-        "crasherA": {
-            "enabled": true
-        },
-        "namespoofA": {
-            "enabled": true,
-            "minNameLength": 3,
-            "maxNameLength": 16
-        },
-        "namespoofB": {
-            "enabled": true,
-            "regex": /[^A-Za-z0-9_ ]/
-        },
-        "bedrockValidate": {
-            "enabled": true,
-            "overworld": true,
-            "nether": true
-        },
-        "reachA": {
-            "enabled": true,
-            "reach": 5
-        },
-        "jesusB": {
-            "enabled": true,
-            "minMotion": 0.0247,
-            "maxMotion": 0.0269
-        },
-        "noslowA": {
-            "enabled": true,
-            "speed": 0.300
-        },
-        "illegalitemsC": {
-            "enabled": true,
-            "maxStack": 64
-        },
-        "invalidsprintA": {
-            "enabled": true
-        },
-        "flyA": {
-            "enabled": true
-        },
-        "illegalitemsD": {
-            "enabled": true,
-            "illegalItems": [
-                "minecraft:movingblock"
-            ]
-        },
         "antikbA": {
             "enabled": true,
             "magnitude": -0.078
         }
-    }
-};
 ```
