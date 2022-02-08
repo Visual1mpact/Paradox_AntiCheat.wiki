@@ -13,7 +13,7 @@ Paradox is based on Scythe AntiCheat and can be found [here.](https://github.com
 </div>
 
 # <img src="https://i.imgur.com/hPmoJ2j.png" border="0" width = 390>
-Want to disable/enable modules? The best way to do this is too navigate to your file location of your Minecraft files, usually located: `%LocalAppData%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\minecraftWorlds`
+Want to disable/enable modules? The best way to do this is too navigate to your file location of your Minecraft files, usually located at: `%LocalAppData%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\minecraftWorlds`
 
 
 
