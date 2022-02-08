@@ -39,3 +39,7 @@ Enabled is currently set to `true`, which means it’s running in game. In some 
 * `reach` - takes an int value, and controls how far is considered illegal reach in the reach check.
 * `speed` - takes a float value, and controls how fast is considered illegal in the speed check
 * `maxStack` - takes an int, and controls what is considered a max stack check in hack clients.
+
+# <img src="https://i.imgur.com/d2bN8jW.png" border="0" width=200 >
+
+To add names to the global ban list, navigate through `scripts/data/globalban.js` and open the file - you can edit the file with whatever program you want (including just notes). Add new names at the top
