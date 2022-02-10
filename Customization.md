@@ -58,3 +58,20 @@ export const banplayer = [
     {name: 'YourAddedName'},
     {name: 'Wildanimal49'},
 ```
+
+The same works for the illegal items list, which can also be found in the same directory! It’s a very simple list that you can add items too, I recommend adding them at the top - only thing that you should keep in mind is that they need a namespace, so `minecraft:itemname` for vanilla items, and `customnamespacehere:itemname` for special addon items.
+
+Before:
+```js
+export const illegalitems = [
+  'minecraft:acacia_standing_sign',
+  'minecraft:acacia_wall_sign',
+```
+
+After:
+```js
+export const illegalitems = [
+  'minecraft:acacia_standing_sign',
+  'minecraft:mynewblock',
+  'minecraft:acacia_wall_sign',
+```
