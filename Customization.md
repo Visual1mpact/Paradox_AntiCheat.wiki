@@ -80,18 +80,17 @@ export const illegalitems = [
 
 Ideally, all commands should have a clone version that works as a function if gametest is off, but most of the anticheat is very reliant on gametest, so the commands listed will be in their gametest version only. If you can’t use gametest (like if you are on Xbox or an older version, I recommend you use a different anticheat, or none at all). 
 
-Let’s talk proper formatting
+Let’s talk proper formatting, `<username>` refers to your target, and is written as `@Playername`, for instance `!invsee @GlitchyTurtle32` - this command check the target’s (GlitchyTurtle32) inventory.
 
 With that said, here is a list of commands: <br>
-```
-!help - Shows a help page, basically just this. 
-```
 
-`!ban` <username> <reason> - Ban the specified user. <br>
+`!help` - Shows a help page, basically just this.
 
-`!kick` <username> <reason> - Kick the specified user. <br>
+`!ban <username> <reason>` - Ban the specified user.
 
-`!mute` <username> <reason> - Mute the specified user. <br>
+`!kick <username> <reason>` - Kick the specified user.
+
+`!mute <username> <reason>` - Mute the specified user.
 
 tellraw @s[scores={gametestapi=1..}] {"rawtext":[{"text":"§6!unmute <username> <reason>§r - Unmute the specified user."}]}
 tellraw @s[scores={gametestapi=1..}] {"rawtext":[{"text":"§6!notify§r - Enables/Disables cheat notifications."}]}
