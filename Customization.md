@@ -76,4 +76,4 @@ export const illegalitems = [
   'minecraft:acacia_wall_sign',
 ```
 
-# <img src="https://i.imgur.com/QkgvXHd.png" border="0">
+# <img src="https://i.imgur.com/wuBZWH1.png" border="0" width =250>
