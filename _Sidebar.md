@@ -6,4 +6,4 @@
 &nbsp;&nbsp;&nbsp;[<img src="https://i.imgur.com/KRMHqx4.png" border="0" height=26>](https://github.com/Visual1mpact/Paradox_AntiCheat/wiki/Customization#-0) <br>
 &nbsp;&nbsp;&nbsp;[<img src="https://i.imgur.com/qfwfdmH.png" border="0" height=24>](https://github.com/Visual1mpact/Paradox_AntiCheat/wiki/Customization#-1) <br>
 &nbsp;&nbsp;&nbsp;[<img src="https://i.imgur.com/FCr0JK8.png" border="0" height=24>](https://github.com/Visual1mpact/Paradox_AntiCheat/wiki/Customization#-2) <br>
-&nbsp;&nbsp;&nbsp;[<img src="https://i.imgur.com/tQdYOFv.png" border="0" height=24>]
+&nbsp;&nbsp;&nbsp;[<img src="https://i.imgur.com/QX1oQCB.png" border="0" height=24>](https://github.com/Visual1mpact/Paradox_AntiCheat/wiki/Customization#-2) <br>
