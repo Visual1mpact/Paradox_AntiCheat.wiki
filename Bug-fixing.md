@@ -10,6 +10,7 @@ One of the main mistakes made when setting up the world is not enabling gametest
 
 [![CF9-E70-C5-5-AD2-43-D8-8936-B8629-BA5-F901.jpg](https://i.postimg.cc/N0QD6H8H/CF9-E70-C5-5-AD2-43-D8-8936-B8629-BA5-F901.jpg)](https://postimg.cc/21Xnm3Kk)
 
+<img src="https://i.imgur.com/k45xmFw.png" border="0" width=450>
 
 
 Further support can be received if you join the [discord.](https://discord.gg/gtAnp7xYHR)
