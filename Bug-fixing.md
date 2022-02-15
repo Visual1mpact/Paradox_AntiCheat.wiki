@@ -29,7 +29,7 @@ This happens for four main reasons.
 Here’s the best solution:
 1. Remove the pack (you will mostly likely have to do this from files, because it has a plug-in)
 2. Join the world after, and clear your inventory of all illegal items (like command blocks)
-3. Remove the tag isBanned if you still have it
+3. Remove the tag isBanned if you still have it `/tag @s remove isBanned`
 4. Check that your name is not on the global ban list, found [here](https://github.com/Visual1mpact/Paradox_AntiCheat/blob/main/scripts/data/globalban.js)
 5. Re-apply the pack.
 6. Rejoin the world and hope for the best!
