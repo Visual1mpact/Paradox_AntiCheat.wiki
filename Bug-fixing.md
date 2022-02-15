@@ -19,5 +19,19 @@ This pack *must* be at the top of the packs list in game. Most of the features t
 
 [![295774-D2-1-F43-4362-8824-A337-C03-D9-BC3.png](https://i.postimg.cc/cHz47f31/295774-D2-1-F43-4362-8824-A337-C03-D9-BC3.png)](https://postimg.cc/N91cB9bZ)
 
+This screen means it's Despawning you from the world. It will do this to a player if it attempts to kick them but is unable (eg, you are the server owner, and can’t be kicked). This happens for four main reasons.
+- You have illegal items in your inventory
+- You have items stacked over 64
+- You manage to tag yourself with isBanned
+- Your Minecraft username is on the global ban list 
+
+Here’s the best solution:
+1. Remove the pack (you will mostly likely have to do this from files, because it has a plug-in)
+2. Join the world after, and clear your inventory of all illegal items (like command blocks)
+3. Remove the tag isBanned if you still have it
+4. Check that your name is not on the global ban list, found [here](https://github.com/Visual1mpact/Paradox_AntiCheat/blob/main/scripts/data/globalban.js)
+5. Re-apply the pack.
+6. Rejoin the world and hope for the best!
+
 
 Further support can be received if you join the [discord.](https://discord.gg/gtAnp7xYHR)
