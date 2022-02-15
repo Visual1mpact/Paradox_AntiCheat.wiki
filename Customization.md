@@ -82,39 +82,39 @@ Ideally, all commands should have a clone version that works as a function if ga
 
 Let’s talk proper formatting, `<username>` refers to your target, and is written as `@Playername`, for instance `!invsee @GlitchyTurtle32` - this command check the target’s (GlitchyTurtle32) inventory. Things like `<reason> ` or `<tag>` are just plaintext. With that said, here is a list of commands: <br>
 
-| **Command**                 | **Usage**                                                                                                                                     |
-|-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
-| !ban <username> <reason>`    | Ban the specified user.                                                                                                                       |
-| !kick <username> <reason>`   | Kick the specified user.                                                                                                                      |
-| !mute <username> <reason>   | Mute the specified user.                                                                                                                      |
-| !unmute <username> <reason> | Unmute the specified user.                                                                                                                    |
-| !notify                     | Enables/Disables cheat notifications.                                                                                                         |
-| !credits                    | Shows credits - thats it.                                                                                                                     |
-| !op <username>              | Adds Op to a player for Paradox AntiCheat features.                                                                                                    |
-| !deop <username>            | Revokes Op from a player in Paradox AntiCheat features.                                                                                       |
-| !modules                    | View all enabled or disabled modules that can be toggled from in game.                                                                        |
-| !allowgma                   | Enables/disables Gamemode 2(Adventure) to be used.                                                                                   |
-| !allowgmc                   | Enables/disables Gamemode 1(Creative) to be used.                                                                                 |
-| !allowgms                   | Enables/disables Gamemode 0(Survival) to be used.                                                                                |
-| !removecb                   | Enables/disables Anti Command Blocks (Clears non-op’s when enabled).                                                                  |
-| !bedrockvalidate            | Enables/disables bedrock validation, which checks and automatically replaces missing bedrock (Such as in the nether roof or at y=0).   |
-| !overridecbe                | Forces the commandblocksenabled gamerule to be enabled or disabled at all times. <br>                                                         |
-| !nofrostwalker              | Enables/disables Anti Frost Walker. High levels of Frost Walker can crash realms. <br>                                                        |
-| !npc                        | Enables/disables Anti NPC's (Kills all NPC's when enabled). It’s disabled by default, so you can log into a world that already has npcs. |
-| !worldborder                | Enables/disables the World Border and its size.                                                                                    |
-| !autoclicker                | Enables/disables Anti Autoclicker.                                                                                                     |
-| !jesus                      | Enables/disables Anti Jesus (Walking on Water and Lava, etc). Sometimes false flags, so watch out.                                    |
-| !phase                      | Enables/disables Anti Phase (Moving through blocks).                                                                   |
-| !enchantedarmor             | Enables/disables Anti Enchanted Armor for all players.                                                                              |
-| !autoaura                   | Enables/disables Auto KillAura checks for all players.                                                                               |
-| !antikb                     | Enables/disables Anti Knockback for all players, which checks for players who aren’t taking knockback.                              |
-| !auracheck <username>       | Manual test for KillAura.                                                                                                                     |
-| !ecwipe <username>          | Clears a players ender chest.                                                                                                                 |
-| !fly <username>             | Enables/disables fly mode in survival.                                                                                                        |
-| !freeze <username>          | Freeze a player and make it so they cant move.                                                                                                |
-| !stats <username>           | View a specific players anticheat logs.                                                                                                       |
-| !fullreport                 | View everyones anticheat logs.                                                                                                                |
-| !vanish                     | Enables/disables vanish (Used for spying on suspects).                                                                                        |
-| !tag <tag>                  | Adds tag to username in chat window.                                                                                                          |
-| !clearchat                  | Clears chat.                                                                                                                                  |
-| !invsee <username>          | Lists all the items in the usernames inventory.                                                                                               |
+| **Command**      | **Usage**                                                                                                                                | **Example**                    |
+|------------------|------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|
+| !ban             | Ban the specified user.                                                                                                                  | !ban @DividingHare956 Hacking  |
+| !kick            | Kick the specified user.                                                                                                                 | !kick @Wildanimal49 Spamming   |
+| !mute            | Mute the specified user.                                                                                                                 | !mute @NicktrosGaming Speaking |
+| !unmute          | Unmute the specified user.                                                                                                               | !unmute @majorasxlinkVA Reason |
+| !notify          | Enables/Disables cheat notifications.                                                                                                    | !notify                        |
+| !credits         | Shows credits - thats it.                                                                                                                | !credits                       |
+| !op              | Adds Op to a player for Paradox AntiCheat features.                                                                                      | !op @MaddeBaddie               |
+| !deop            | Revokes Op from a player in Paradox AntiCheat features.                                                                                  | !deop @MaddeBaddie             |
+| !modules         | View all enabled or disabled modules that can be toggled from in game.                                                                   | !modules                       |
+| !allowgma        | Enables/disables Gamemode 2(Adventure) to be used.                                                                                       | !allowgma                      |
+| !allowgmc        | Enables/disables Gamemode 1(Creative) to be used.                                                                                        | !allowgmc                      |
+| !allowgms        | Enables/disables Gamemode 0(Survival) to be used.                                                                                        | !allowgms                      |
+| !removecb        | Enables/disables Anti Command Blocks (Clears non-op’s when enabled).                                                                     | !removecb                      |
+| !bedrockvalidate | Enables/disables bedrock validation, which checks and automatically replaces missing bedrock (Such as in the nether roof or at y=0).     | !bedrockvalidate               |
+| !overridecbe     | Forces the commandblocksenabled gamerule to be enabled or disabled at all times.                                                         | !overridecbe                   |
+| !nofrostwalker   | Enables/disables Anti Frost Walker (which unenchants everyone’s boots) High levels of Frost Walker can crash realms.                     | !nofrostwalker                 |
+| !npc             | Enables/disables Anti NPC's (Kills all NPC's when enabled). It’s disabled by default, so you can log into a world that already has npcs. | !npcs                          |
+| !worldborder     | Enables/disables the World Border and its size.                                                                                          | !worldborder                   |
+| !autoclicker     | Enables/disables Anti Autoclicker.                                                                                                       | !autoclicker                   |
+| !jesus           | Enables/disables Anti Jesus (Walking on Water and Lava, etc). Sometimes false flags, so watch out.                                       | !jesus                         |
+| !phase           | Enables/disables Anti Phase (Moving through blocks).                                                                                     | !phase                         |
+| !enchantedarmor  | Enables/disables Anti Enchanted Armor for all players.                                                                                   | !enchantedarmor                |
+| !autoaura        | Enables/disables Auto KillAura checks for all players.                                                                                   | !autoaura                      |
+| !antikb          | Enables/disables Anti Knockback for all players, which checks for players who aren’t taking knockback.                                   | !antikb                        |
+| !auracheck       | Manually tests for KillAura.                                                                                                             | !auracheck @MCharizard         |
+| !ecwipe          | Clears a players ender chest.                                                                                                            | !ecwipe @Crazygamer            |
+| !fly             | Enables/disables fly mode in survival for you.                                                                                           | !fly                           |
+| !freeze          | Freeze a player and make it so they cant move.                                                                                           | !freeze @gingerfrog79175       |
+| !stats           | View a specific players anticheat logs.                                                                                                  | !stats @Loudambeince           |
+| !fullreport      | View everyones anticheat logs.                                                                                                           | !fullreport                    |
+| !vanish          | Enables/disables vanish (Used for spying on suspects).                                                                                   | !vanish                        |
+| !tag             | Adds tag to username in chat window, only supports op’s right now.                                                                       | !tag Admin                     |
+| !clearchat       | Clears chat.                                                                                                                             | !clearchat                     |
+| !invsee          | Lists all the items in the usernames inventory.                                                                                          | !invsee @BIGBOY6914            |
