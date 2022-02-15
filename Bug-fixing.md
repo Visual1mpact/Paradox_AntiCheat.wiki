@@ -16,10 +16,11 @@ This pack *must* be at the top of the packs list in game. Most of the features t
 
 <img src="https://i.imgur.com/HGkCfKK.png" border="0" width=300>
 
+This screen means it's Despawning you from the world. It will do this to a player if it attempts to kick them but is unable (eg, you are the server owner, and can’t be kicked). 
 
 [![295774-D2-1-F43-4362-8824-A337-C03-D9-BC3.png](https://i.postimg.cc/cHz47f31/295774-D2-1-F43-4362-8824-A337-C03-D9-BC3.png)](https://postimg.cc/N91cB9bZ)
 
-This screen means it's Despawning you from the world. It will do this to a player if it attempts to kick them but is unable (eg, you are the server owner, and can’t be kicked). This happens for four main reasons.
+This happens for four main reasons.
 - You have illegal items in your inventory
 - You have items stacked over 64
 - You manage to tag yourself with isBanned
