@@ -10,11 +10,11 @@ One of the main mistakes made when setting up the world is not enabling gametest
 
 [![CF9-E70-C5-5-AD2-43-D8-8936-B8629-BA5-F901.jpg](https://i.postimg.cc/N0QD6H8H/CF9-E70-C5-5-AD2-43-D8-8936-B8629-BA5-F901.jpg)](https://postimg.cc/21Xnm3Kk)
 
-<img src="https://i.imgur.com/k45xmFw.png" border="0" width=450> 
+# <img src="https://i.imgur.com/k45xmFw.png" border="0" width=450> 
 
 This pack *must* be at the top of the packs list in game. Most of the features that this anticheat have rely on the `player.json` file, and some other packs will also have this file, and if placed on top of it, will overwrite/conflict with it - and break both packs. If you need both packs working, you might have to manually combine them yourself. Videos like [this](https://www.google.ca/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwi0oaXtqoL2AhVMJzQIHUrvBIwQFnoECAUQAw&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D4KQXMPN4mZc&usg=AOvVaw2IsxAsHuPyltsn1i8Fu590) might be helpful. You can always reach out over discord to get help.
 
-<img src="https://i.imgur.com/HGkCfKK.png" border="0" width=300>
+# <img src="https://i.imgur.com/HGkCfKK.png" border="0" width=300>
 
 This screen means it's Despawning you from the world. It will do this to a player if it attempts to kick them but is unable (eg, you are the server owner, and can’t be kicked). 
 
