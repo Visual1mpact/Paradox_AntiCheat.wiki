@@ -84,8 +84,8 @@ Let’s talk proper formatting, `<username>` refers to your target, and is writt
 
 | **Command**                 | **Usage**                                                                                                                                     |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
-| !ban <username> <reason>    | Ban the specified user.                                                                                                                       |
-| !kick <username> <reason>   | Kick the specified user.                                                                                                                      |
+| !ban <username> <reason>`    | Ban the specified user.                                                                                                                       |
+| !kick <username> <reason>`   | Kick the specified user.                                                                                                                      |
 | !mute <username> <reason>   | Mute the specified user.                                                                                                                      |
 | !unmute <username> <reason> | Unmute the specified user.                                                                                                                    |
 | !notify                     | Enables/Disables cheat notifications.                                                                                                         |
