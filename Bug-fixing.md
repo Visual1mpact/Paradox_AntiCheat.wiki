@@ -33,6 +33,3 @@ Here’s the best solution:
 4. Check that your name is not on the global ban list, found [here](https://github.com/Visual1mpact/Paradox_AntiCheat/blob/main/scripts/data/globalban.js)
 5. Re-apply the pack.
 6. Rejoin the world and hope for the best!
-
-
-Further support can be received if you join the [discord.](https://discord.gg/gtAnp7xYHR)
