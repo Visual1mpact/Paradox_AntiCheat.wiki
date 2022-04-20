@@ -73,41 +73,69 @@ export const illegalitems = [
 
 Ideally, all commands should have a clone version that works as a function if gametest is off, but most of the anticheat is very reliant on gametest, so the commands listed will be in their gametest version only. If you can’t use gametest (like if you are on Xbox or an older version, I recommend you use a different anticheat, or none at all). 
 
-Let’s talk proper formatting, `<username>` refers to your target, and is written as `@Playername`, for instance `!invsee @GlitchyTurtle32` - this command check the target’s (GlitchyTurtle32) inventory. Things like `<reason> ` or `<tag>` are just plaintext. With that said, here is a list of commands: <br>
-
-| **Command**      | **Usage**                                                                                                                                | **Example**                    |
-|------------------|------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|
-| !ban             | Ban the specified user.                                                                                                                  | !ban @DividingHare956 Hacking  |
-| !kick            | Kick the specified user.                                                                                                                 | !kick @Wildanimal49 Spamming   |
-| !mute            | Mute the specified user.                                                                                                                 | !mute @NicktrosGaming Speaking |
-| !unmute          | Unmute the specified user.                                                                                                               | !unmute @majorasxlinkVA Reason |
-| !notify          | Enables/Disables cheat notifications.                                                                                                    | !notify                        |
-| !credits         | Shows credits - thats it.                                                                                                                | !credits                       |
-| !op              | Adds Op to a player for Paradox AntiCheat features.                                                                                      | !op @MaddeBaddie               |
-| !deop            | Revokes Op from a player in Paradox AntiCheat features.                                                                                  | !deop @MaddeBaddie             |
-| !modules         | View all enabled or disabled modules that can be toggled from in game.                                                                   | !modules                       |
-| !allowgma        | Enables/disables Gamemode 2(Adventure) to be used.                                                                                       | !allowgma                      |
-| !allowgmc        | Enables/disables Gamemode 1(Creative) to be used.                                                                                        | !allowgmc                      |
-| !allowgms        | Enables/disables Gamemode 0(Survival) to be used.                                                                                        | !allowgms                      |
-| !removecb        | Enables/disables Anti Command Blocks (Clears non-op’s when enabled).                                                                     | !removecb                      |
-| !bedrockvalidate | Enables/disables bedrock validation, which checks and automatically replaces missing bedrock (Such as in the nether roof or at y=0).     | !bedrockvalidate               |
-| !overridecbe     | Forces the commandblocksenabled gamerule to be enabled or disabled at all times.                                                         | !overridecbe                   |
-| !nofrostwalker   | Enables/disables Anti Frost Walker (which unenchants everyone’s boots) High levels of Frost Walker can crash realms.                     | !nofrostwalker                 |
-| !npc             | Enables/disables Anti NPC's (Kills all NPC's when enabled). It’s disabled by default, so you can log into a world that already has npcs. | !npcs                          |
-| !worldborder     | Enables/disables the World Border and its size.                                                                                          | !worldborder                   |
-| !autoclicker     | Enables/disables Anti Autoclicker.                                                                                                       | !autoclicker                   |
-| !jesus           | Enables/disables Anti Jesus (Walking on Water and Lava, etc). Sometimes false flags, so watch out.                                       | !jesus                         |
-| !phase           | Enables/disables Anti Phase (Moving through blocks).                                                                                     | !phase                         |
-| !enchantedarmor  | Enables/disables Anti Enchanted Armor for all players.                                                                                   | !enchantedarmor                |
-| !autoaura        | Enables/disables Auto KillAura checks for all players.                                                                                   | !autoaura                      |
-| !antikb          | Enables/disables Anti Knockback for all players, which checks for players who aren’t taking knockback.                                   | !antikb                        |
-| !auracheck       | Manually tests for KillAura.                                                                                                             | !auracheck @MCharizard         |
-| !ecwipe          | Clears a players ender chest.                                                                                                            | !ecwipe @Crazygamer            |
-| !fly             | Enables/disables fly mode in survival for you.                                                                                           | !fly                           |
-| !freeze          | Freeze a player and make it so they cant move.                                                                                           | !freeze @gingerfrog79175       |
-| !stats           | View a specific players anticheat logs.                                                                                                  | !stats @Loudambeince           |
-| !fullreport      | View everyones anticheat logs.                                                                                                           | !fullreport                    |
-| !vanish          | Enables/disables vanish (Used for spying on suspects).                                                                                   | !vanish                        |
-| !tag             | Adds tag to username in chat window, only supports op’s right now.                                                                       | !tag Admin                     |
-| !clearchat       | Clears chat.                                                                                                                             | !clearchat                     |
-| !invsee          | Lists all the items in the usernames inventory.                                                                                          | !invsee @BIGBOY6914            |
+| **Command**            | **Usage**                                                                                  | **Example**                        |
+|-------------------------|---------------------------------------------------------------------------------------------|-------------------------------------|
+| !help                  | Shows a help page similar to this in Minecraft.                                            | !help                              |
+| !ban                   | Ban the specified user.                                                                    | !ban @DividingHare956 Hacking      |
+| !kick                  | Kick the specified user.                                                                   | !kick @Wildanimal49 Spamming       |
+| !mute                  | Mute the specified user.                                                                   | !mute @NicktrosGaming Speaking     |
+| !umute                 | Unmute the specified user.                                                                 | !unmute @NicktrosGaming            |
+| !notify                | Enables/Disables cheat notifications.                                                      | !notify                            |
+| !credits               | Shows the credits - thats it.                                                              | !credits                           |
+| !op                    | Adds Op to a player for Paradox AntiCheat features.                                        | !op @Visual1mpact                  |
+| !deop                  | Revokes Op from a player in Paradox AntiCheat features.                                    | !deop @GlitchyTurtle               |
+| !modules               | View all enabled or disabled modules that can be toggled from in game.                     | !modules                           |
+| !prefix                | Change the command prefix to something else, like ?help.                                   | !prefix ¥                          |
+| !prefix reset          | Change the command prefix back to default: !help                                           | !prefix reset                      |
+| !lockdown              | Kicks all players from the server, aside from staff. Useful for maintenance.               | !lockdown                          |
+| !punish                | Remove all items from a specified players inventory and ender chest.                       | !punish @BIGBOY6914                |
+| !tpa                   | Teleport to a specified player.                                                            | !tpa @soupergamer0                 |
+| !auracheck             | Summons a fake player entity to test a suspected hacker.                                   | !auracheck @CardPenguin8630        |
+| !ecwipe                | Clears a players ender chest.                                                              | !ecwipe @Crazygamer                |
+| !fly                   | Enables/disables fly mode in survival for you.                                             | !fly                               |
+| !freeze                | Freeze a player and make it so they cant move.                                             | !freeze @gingerfrog79175           |
+| !stats                 | View a specific players anticheat logs.                                                    | !stats @Loudambeince               |
+| !fullreport            | View all players anticheat logs, will spam chat a bit.                                     | !fullreport                        |
+| !vanish                | Turns you invisible so you can follow suspects. View a specific players anticheat logs.    | !vanish                            |
+| !clearchat             | This command clears chat. What else would it do?                                           | !clearchat                         |
+| !invsee                | List a specified players inventory in chat, including data values.                         | !invsee @sandshrew81               |
+| !sethome               | Optional command for players to set their home, which the can teleport back to easily.     | !sethome                           |
+| !gohome                | The second portion of the !sethome command. Teleports you to your set home.                | !gohome                            |
+| !tag                   | Adds a chat rank to a specified player, which will show when they send messages.           | !tag @Point Rank:Admin             |
+| !tag reset             | Resets the chart rank of a specified player.                                               | !tag @Point reset                  |
+| !allowgma              | Toggles this module. Allows players to be in game mode adventure.                          | !allowgma                           |
+| !allowgmc              | Toggles this module. Allows players to be in game mode creative.                           | !allowgmc                           |
+| !allowgms              | Toggles this module. Allows players to be in game mode survival.                           | !allowgms                           |
+| !removecb              | Toggles this module. Removes command blocks near players.                                  | !removecb                           |
+| !bedrockvalidate       | Toggles this module. Replaces the floor bedrock automatically every few seconds.           | !bedrockvalidate                    |
+| !overridecbe           | Toggles this module.                                                                       | !overridecbe                        |
+| !nofrostwalker         | Toggles this module. Turns off frostwalker by replacing the boots item.                    | !nofrostwalker                      |
+| !worldborder           | Toggles this module. Stops players from going past a certain set of coordinates.           | !worldborder                        |
+| !autoclicker           | Toggles this module. Stops players who click over a certain cps.                           | !autoclicker                        |
+| !jesusa                | Toggles this module. Prevents players from walking on water.                               | !jesusa                             |
+| !enchantedarmor        | Toggles this module. Prevents players from wearing enchanted armor.                        | !enchantedarmor                     |
+| !autoaura              | Toggles this module. Periodically tests for players using killaura.                        | !autoaura                           |
+| !antikb                | Toggles this module. Prevents players from using hacks to stop taking knockback.           | !antikb                             |
+| !badpackets1           | Toggles this module. Prevents players sending invalid packets.                             | !badpackets1                        |
+| !spammera              | Toggles this module. Prevents players from spamming while moving.                          | !spammera                           |
+| !spammerb              | Toggles this module. Prevents players from spamming hitting another player.                | !spammerb                           |
+| !spammerc              | Toggles this module. Prevents players from spamming right clicking.                        | !spammerc                           |
+| !spammerd              | Toggles this module. Prevents players from spamming while in GUI.                          | !spammerd                           |
+| !antispam              | Toggles this module. Prevents players from spamming, covers all modules of spam.           | !antispam                           |
+| !crashera              | Toggles this module. Prevents players from crashing the game with invalid cords.           | !crashera                           |
+| !namespoofa            | Toggles this module. Detects players with a impossibly long name.                          | !namespoofa                         |
+| !namespoofb            | Toggles this module. Detects players with invalid characters in their name.                | !namespoofb                         |
+| !reacha                | Toggles this module. Detects players with a certain level of reach hits.                   | !reacha                             |
+| !reachb                | Toggles this module. Detects players who place blocks out of range.                        | !reachb                             |
+| !noslowa               | Toggles this module. Detects player with slowness who are moving at normal speed.          | !noslowa                            |
+| !flya                  | Toggles this module. Detects players in the air while also being velocity boosted.         | !flya                               |
+| !illegalitemsa         | Toggles this module. Clears players of illegal items every tick.                           | !illegalitemsa                      |
+| !illegalitemsb         | Toggles this module. Clears players of illegal items before items can be used.             | !illegalitemsb                      |
+| !illegalitemsc         | Toggles this module. Detects items in chests, and kicks players with nbt data chests.      | !illegalitemsc                      |
+| !stackban              | Toggles this module. Detects player with items over 64.                                    | !stackban                           |
+| !antiscaffolda         | Toggles this module. Stops players from scaffolding by counting blocks per second.         | !antiscaffolda                      |
+| !antinukera            | Toggles this module. Stops players from nuking the world and kicks them.                   | !antinukera                         |
+| !xraya                 | Toggles this module. Tells staff in chat when someone mines an ore.                        | !xraya                              |
+| !chatranks             | Toggles this module.Turns of the chat ranks feature from !tag.                             | !chatranks                          |
+| !antishulker           | Toggles this module. Clears shulkers from players inventories.                             | !antishulker                        |
+| !unbanwindow           | Allows banned players to join for a time, and automatically unbans them when they join.    | !unbanwindow                        |
