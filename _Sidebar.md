@@ -11,4 +11,4 @@
 &nbsp;&nbsp;&nbsp;[<img src="https://i.imgur.com/KRMHqx4.png" border="0" height=26>](https://github.com/Visual1mpact/Paradox_AntiCheat/wiki/Bug-fixing#) <br>
 &nbsp;&nbsp;&nbsp;[<img src="https://i.imgur.com/OlXKUpG.png" border="0" height=26>](https://github.com/Visual1mpact/Paradox_AntiCheat/wiki/Bug-fixing#-1) <br>
 &nbsp;&nbsp;&nbsp;[<img src="https://i.imgur.com/Wf6bMmh.png" border="0" height=24>](https://github.com/Visual1mpact/Paradox_AntiCheat/wiki/Bug-fixing#-2) <br>
-&nbsp;&nbsp;&nbsp;[<img src="https://i.imgur.com/DZKs0nF.png" border="0" height=24>]
+&nbsp;&nbsp;&nbsp;[<img src="https://i.imgur.com/DZKs0nF.png" border="0" height=24>](https://github.com/Visual1mpact/Paradox_AntiCheat/wiki/Bug-fixing#-3) <br>
