@@ -34,4 +34,4 @@ Here’s the best solution:
 
 # <img src="https://i.imgur.com/IwV75qm.png" border="0" width = 150>
 
-There is a new commands, recently added, called `!unbanwindow`
+There is a new command, recently added, called `!unbanwindow`. Run this to allow banned players to join back, and then run it again after they have joined to close off the connection. Players who join during this connection will be permanently unbanned (at least until you ban them again). Make sure to run this command twice, because only running it once will leave the connection open.
