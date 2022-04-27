@@ -99,24 +99,25 @@ Ideally, all commands should have a clone version that works as a function if ga
 | !vanish                | Turns you invisible so you can follow suspects. View a specific players anticheat logs.    | !vanish                            |
 | !clearchat             | This command clears chat. What else would it do?                                           | !clearchat                         |
 | !invsee                | List a specified players inventory in chat, including data values.                         | !invsee @sandshrew81               |
-| !sethome               | Optional command for players to set their home, which the can teleport back to easily.     | !sethome                           |
-| !gohome                | The second portion of the !sethome command. Teleports you to your set home.                | !gohome                            |
+| !sethome               | Optional command for players to set their home, which the can teleport back to easily.     | !sethome <name>                           |
+| !gohome                | Teleports you to your set home if it exists.                                               | !gohome <name>                            |
+| !listhome              | Shows a list of saved homes to teleport back to.                                           | !listhome                            |
+| !delhome               | Deletes a saved home location from your list if it exists.                                 | !delhome <name>                            |
 | !tag                   | Adds a chat rank to a specified player, which will show when they send messages.           | !tag @Point Rank:Admin             |
 | !tag reset             | Resets the chart rank of a specified player.                                               | !tag @Point reset                  |
 | !allowgma              | Toggles this module. Allows players to be in game mode adventure.                          | !allowgma                           |
 | !allowgmc              | Toggles this module. Allows players to be in game mode creative.                           | !allowgmc                           |
 | !allowgms              | Toggles this module. Allows players to be in game mode survival.                           | !allowgms                           |
 | !removecb              | Toggles this module. Removes command blocks near players.                                  | !removecb                           |
-| !bedrockvalidate       | Toggles this module. Replaces the floor bedrock automatically every few seconds.           | !bedrockvalidate                    |
-| !overridecbe           | Toggles this module.                                                                       | !overridecbe                        |
-| !nofrostwalker         | Toggles this module. Turns off frostwalker by replacing the boots item.                    | !nofrostwalker                      |
+| !bedrockvalidate       | Toggles this module. Replaces bedrock automatically every few seconds.                     | !bedrockvalidate                    |
+| !overridecbe           | Toggles this module. Forces commandblocksenabled gamerule to be enabled or disabled at all times                                                                      | !overridecbe                        |
 | !worldborder           | Toggles this module. Stops players from going past a certain set of coordinates.           | !worldborder                        |
-| !autoclicker           | Toggles this module. Stops players who click over a certain cps.                           | !autoclicker                        |
-| !jesusa                | Toggles this module. Prevents players from walking on water.                               | !jesusa                             |
+| !autoclicker           | Toggles this module. Stops players who click over a certain cps while attacking.           | !autoclicker                        |
+| !jesusa                | Toggles this module. Prevents players from walking on water or lava.                       | !jesusa                             |
 | !enchantedarmor        | Toggles this module. Prevents players from wearing enchanted armor.                        | !enchantedarmor                     |
 | !autoaura              | Toggles this module. Periodically tests for players using killaura.                        | !autoaura                           |
 | !antikb                | Toggles this module. Prevents players from using hacks to stop taking knockback.           | !antikb                             |
-| !badpackets1           | Toggles this module. Prevents players sending invalid packets.                             | !badpackets1                        |
+| !badpackets1           | Toggles this module. Checks message length for each broadcast.                             | !badpackets1                        |
 | !spammera              | Toggles this module. Prevents players from spamming while moving.                          | !spammera                           |
 | !spammerb              | Toggles this module. Prevents players from spamming hitting another player.                | !spammerb                           |
 | !spammerc              | Toggles this module. Prevents players from spamming right clicking.                        | !spammerc                           |
@@ -125,17 +126,18 @@ Ideally, all commands should have a clone version that works as a function if ga
 | !crashera              | Toggles this module. Prevents players from crashing the game with invalid cords.           | !crashera                           |
 | !namespoofa            | Toggles this module. Detects players with a impossibly long name.                          | !namespoofa                         |
 | !namespoofb            | Toggles this module. Detects players with invalid characters in their name.                | !namespoofb                         |
-| !reacha                | Toggles this module. Detects players with a certain level of reach hits.                   | !reacha                             |
-| !reachb                | Toggles this module. Detects players who place blocks out of range.                        | !reachb                             |
+| !reacha                | Toggles this module. Detects players who place blocks out of range.                        | !reacha                             |
+| !reachb                | Toggles this module. Detects players who break blocks out of range.                        | !reachb                             |
 | !noslowa               | Toggles this module. Detects player with slowness who are moving at normal speed.          | !noslowa                            |
 | !flya                  | Toggles this module. Detects players in the air while also being velocity boosted.         | !flya                               |
-| !illegalitemsa         | Toggles this module. Clears players of illegal items every tick.                           | !illegalitemsa                      |
+| !illegalitemsa         | Toggles this module. Clears players of illegal items from their inventory.                 | !illegalitemsa                      |
 | !illegalitemsb         | Toggles this module. Clears players of illegal items before items can be used.             | !illegalitemsb                      |
-| !illegalitemsc         | Toggles this module. Detects items in chests, and kicks players with nbt data chests.      | !illegalitemsc                      |
-| !stackban              | Toggles this module. Detects player with items over 64.                                    | !stackban                           |
-| !antiscaffolda         | Toggles this module. Stops players from scaffolding by counting blocks per second.         | !antiscaffolda                      |
-| !antinukera            | Toggles this module. Stops players from nuking the world and kicks them.                   | !antinukera                         |
-| !xraya                 | Toggles this module. Tells staff in chat when someone mines an ore.                        | !xraya                              |
-| !chatranks             | Toggles this module.Turns of the chat ranks feature from !tag.                             | !chatranks                          |
+| !illegalitemsc         | Toggles this module. Clears illegal items placed in the world.                             | !illegalitemsc                      |
+| !illegalitemsd         | Toggles this module. Detects illegal items dropped in the world.                           | !illegalitemsc                      |
+| !stackban              | Toggles this module. Detects player with items over 64 and bans them.                      | !stackban                           |
+| !antiscaffolda         | Toggles this module. Prevents players from scaffolding by counting blocks per second.      | !antiscaffolda                      |
+| !antinukera            | Toggles this module. Prevents players from nuking the world.                               | !antinukera                         |
+| !xraya                 | Toggles this module. Tells staff in chat when someone mines an ore and where.              | !xraya                              |
+| !chatranks             | Toggles this module.Turns off the chat ranks feature from !tag.                            | !chatranks                          |
 | !antishulker           | Toggles this module. Clears shulkers from players inventories.                             | !antishulker                        |
-| !unbanwindow           | Allows banned players to join for a time, and automatically unbans them when they join.    | !unbanwindow                        |
+| !unbanwindow           | Allows banned players to join for a time. Remove their tag `isBanned` when they join.      | !unbanwindow                        |
